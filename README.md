@@ -113,9 +113,9 @@ Persian/RTL Word and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, wi
 Open to freelance work, remote collaboration, and interesting problems in electronics, audio, telecom, or software.
 
 <p align="center">
-  <a href="mailto:siina.effati@gmail.com">siina.effati@gmail.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/siinnnaaa">GitHub</a>
+  <a href="mailto:siina.effati@gmail.com"><img src="https://img.shields.io/badge/Email-siina.effati@gmail.com-21262d?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=c9d1d9" alt="Email" /></a>
+  &nbsp;
+  <a href="https://github.com/siinnnaaa"><img src="https://img.shields.io/badge/GitHub-siinnnaaa-21262d?style=flat-square&labelColor=0d1117&logo=github&logoColor=c9d1d9" alt="GitHub" /></a>
 </p>
 
 <div align="center">
