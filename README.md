@@ -4,12 +4,12 @@
 
 ## About
 
-Hands-on electronics and audio lover. I learn by building — from analog and digital circuit design, PCB layout, and embedded firmware to audio signal processing and full-stack software.
+Hands-on electronics and audio lover. I learn by building — from analog and digital circuit design, PCB layout, and embedded firmware to audio signal processing and AI-assisted web development.
 
 - **Audio electronics** — synthesizers, guitar effect pedals, and signal-analysis tools
 - **Embedded systems** — microcontrollers, sensors, and real-time control
 - **Telecom & signal processing** — circuit design, simulation, and audio DSP
-- **Web software** — practical full-stack tools for real businesses
+- **Web applications** — AI-assisted, practical tools for clinics, warehouses, and internal operations
 
 Open to freelance projects, remote collaboration, and interesting engineering problems.
 
