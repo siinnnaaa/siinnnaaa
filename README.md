@@ -92,16 +92,6 @@ Persian/RTL Word and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, wi
 </tr>
 </table>
 
-### More Work
-
-- **Noise Toaster synthesizer** — Semi-modular synth based on Ray Wilson's design: full PCB layout, board assembly, and custom enclosure.
-- **Wah pedal** — Guitar effect built around an STM32 "Black Pill", with a custom PCB and 3D-printed enclosure.
-- **Delay / Reverb pedal** — Instrument effect pedal, in progress.
-- **Clinic EMR / CRM** — Offline multi-station clinic system on a LAN: Node.js/Express, Socket.io, SQLite (WAL), UDP server discovery, conflict-free scheduling, doctor-share ledger, formula-driven Excel reports, and zero-downtime backups.
-- **WMS / ERP PWA** — Inventory and production planning for a metal-parts workshop: TypeScript/Express, SQLite, JWT/scrypt RBAC, five-stage part tracking, reorder point & ABC analysis, IRA% stocktaking, KPI dashboard, and RTL UI with Jalali calendar.
-- **3D printer build** — Assembled from parts, wired the electronics, and configured, compiled, and calibrated Marlin firmware.
-- **Electronic stethoscope** — Built from scratch with a custom amplifier and low-pass filter.
-
 ## Activity
 
 <div align="center">
