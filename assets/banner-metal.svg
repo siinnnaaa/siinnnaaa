@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Sina - Electronics, Audio, Telecom and AI">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Sina - Electronics, Audio, Telecom, AI and Heavy Metal">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#070b10"/>
@@ -9,8 +9,8 @@
       <stop stop-color="#22d3ee" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1090 240) rotate(-25) scale(440 250)">
-      <stop stop-color="#8b5cf6" stop-opacity="0.2"/>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1120 190) rotate(-25) scale(470 280)">
+      <stop stop-color="#8b5cf6" stop-opacity="0.26"/>
       <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="signal" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
@@ -35,12 +35,24 @@
       <stop offset="0.78" stop-color="#ffffff" stop-opacity="1"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.25"/>
     </linearGradient>
+    <linearGradient id="bodyGrad" x1="30" y1="5" x2="184" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1c2540"/>
+      <stop offset="0.5" stop-color="#0e1424"/>
+      <stop offset="1" stop-color="#1b1332"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="20" y1="0" x2="400" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0" y1="0" x2="24" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.55" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" stroke="#1e293b" stroke-opacity="0.38" stroke-width="1"/>
     </pattern>
-    <filter id="soft" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="6"/>
-    </filter>
     <filter id="nameGlow" x="-20%" y="-40%" width="140%" height="180%">
       <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#38bdf8" flood-opacity="0.28"/>
     </filter>
@@ -50,6 +62,12 @@
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
+    </filter>
+    <filter id="guitarGlow" x="-30%" y="-50%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#8b5cf6" flood-opacity="0.4"/>
+    </filter>
+    <filter id="boltGlow" x="-100%" y="-60%" width="300%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#a78bfa" flood-opacity="0.55"/>
     </filter>
     <mask id="barsMask">
       <rect width="1280" height="320" fill="url(#barFade)"/>
@@ -71,35 +89,67 @@
     </g>
   </g>
 
-  <!-- circuit traces -->
+  <!-- circuit traces (left) -->
   <g stroke="#22d3ee" stroke-opacity="0.24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M0 74 H92 L122 104 H190"/>
     <path d="M0 132 H58 L88 162 H150"/>
     <path d="M0 246 H104 L132 218 H206"/>
-    <path d="M1280 74 H1188 L1158 104 H1090"/>
-    <path d="M1280 132 H1222 L1192 162 H1130"/>
-    <path d="M1280 246 H1176 L1148 218 H1074"/>
   </g>
   <g fill="#0b1118" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5">
     <circle cx="190" cy="104" r="4"/>
     <circle cx="150" cy="162" r="4"/>
     <circle cx="206" cy="218" r="4"/>
-    <circle cx="1090" cy="104" r="4"/>
-    <circle cx="1130" cy="162" r="4"/>
-    <circle cx="1074" cy="218" r="4"/>
   </g>
   <g fill="#22d3ee" fill-opacity="0.5">
     <circle cx="64" cy="74" r="2.2"/>
     <circle cx="40" cy="132" r="2.2"/>
     <circle cx="80" cy="246" r="2.2"/>
-    <circle cx="1216" cy="74" r="2.2"/>
-    <circle cx="1240" cy="132" r="2.2"/>
-    <circle cx="1200" cy="246" r="2.2"/>
   </g>
 
   <!-- signal waveform behind the name -->
   <g transform="translate(0,-109) scale(1,1.5)">
     <path d="M0 167.6 L8 168.4 L16 168.6 L24 168.3 L32 168.1 L40 168.3 L48 169.0 L56 169.5 L64 169.2 L72 167.8 L80 165.6 L88 163.8 L96 163.2 L104 164.2 L112 166.2 L120 168.1 L128 169.0 L136 168.9 L144 168.8 L152 169.5 L160 171.6 L168 174.3 L176 176.1 L184 175.6 L192 172.4 L200 167.8 L208 163.6 L216 161.3 L224 160.7 L232 160.8 L240 160.0 L248 157.6 L256 154.6 L264 152.9 L272 154.2 L280 158.6 L288 164.3 L296 168.8 L304 170.2 L312 168.6 L320 165.9 L328 164.1 L336 164.3 L344 165.7 L352 165.9 L360 163.3 L368 157.8 L376 151.6 L384 147.8 L392 148.5 L400 153.2 L408 159.7 L416 164.9 L424 167.3 L432 167.9 L440 169.1 L448 172.8 L456 179.0 L464 185.4 L472 188.7 L480 186.9 L488 180.6 L496 173.0 L504 167.5 L512 165.8 L520 167.0 L528 168.4 L536 167.5 L544 164.2 L552 160.7 L560 160.1 L568 164.3 L576 172.1 L584 180.3 L592 185.1 L600 184.7 L608 180.4 L616 175.2 L624 172.1 L632 171.6 L640 171.6 L648 169.3 L656 163.0 L664 153.9 L672 145.4 L680 141.1 L688 142.5 L696 148.1 L704 154.3 L712 158.2 L720 158.9 L728 158.3 L736 159.1 L744 163.0 L752 169.1 L760 174.3 L768 175.5 L776 171.5 L784 164.2 L792 157.2 L800 153.4 L808 153.7 L816 156.3 L824 158.4 L832 158.2 L840 156.3 L848 155.3 L856 157.6 L864 164.0 L872 172.6 L880 180.2 L888 184.0 L896 183.5 L904 180.4 L912 177.4 L920 176.4 L928 177.1 L936 177.5 L944 175.6 L952 170.8 L960 164.7 L968 159.9 L976 158.6 L984 160.9 L992 165.2 L1000 168.9 L1008 170.4 L1016 169.9 L1024 168.9 L1032 169.1 L1040 171.0 L1048 173.6 L1056 174.9 L1064 173.5 L1072 169.5 L1080 164.5 L1088 160.4 L1096 158.5 L1104 158.6 L1112 159.5 L1120 159.8 L1128 159.1 L1136 158.0 L1144 157.8 L1152 159.2 L1160 162.1 L1168 165.4 L1176 167.8 L1184 168.5 L1192 167.8 L1200 166.6 L1208 165.8 L1216 165.9 L1224 166.3 L1232 166.5 L1240 165.9 L1248 164.8 L1256 163.6 L1264 163.1 L1272 163.5 L1280 164.6" stroke="url(#signal)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.42"/>
+  </g>
+
+  <!-- lightning bolt -->
+  <g transform="translate(1003,46) rotate(14) scale(1.05)" filter="url(#boltGlow)">
+    <path d="M14 0 L2 22 L11 22 L6 40 L23 16 L13 16 Z" fill="url(#boltGrad)"/>
+  </g>
+
+  <!-- heavy metal Flying V guitar -->
+  <g transform="translate(1124,158) rotate(-30) scale(0.86) translate(-200,-70)" filter="url(#guitarGlow)">
+    <path d="M188 58 L22 2 L46 20 L104 70 L46 120 L22 138 L188 82 Z" fill="url(#bodyGrad)" stroke="url(#edge)" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M176 62 L36 11 M176 78 L36 129" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="66" cy="111" r="4" fill="#0f172a" stroke="#22d3ee" stroke-width="1.3"/>
+    <circle cx="66" cy="111" r="1.2" fill="#22d3ee"/>
+    <circle cx="81" cy="104" r="4" fill="#0f172a" stroke="#22d3ee" stroke-width="1.3"/>
+    <circle cx="81" cy="104" r="1.2" fill="#22d3ee"/>
+    <circle cx="97" cy="98" r="2" fill="#c084fc" opacity="0.9"/>
+    <rect x="114" y="61.5" width="4.5" height="17" rx="1.2" fill="#475569"/>
+    <rect x="123" y="60" width="7" height="20" rx="1.6" fill="#64748b" stroke="#94a3b8" stroke-width="0.8"/>
+    <rect x="144" y="60" width="17" height="20" rx="2.4" fill="#0b1220" stroke="#38bdf8" stroke-opacity="0.8" stroke-width="1.3"/>
+    <g fill="#94a3b8">
+      <circle cx="149" cy="66" r="1.1"/><circle cx="153" cy="66" r="1.1"/><circle cx="157" cy="66" r="1.1"/>
+      <circle cx="149" cy="74" r="1.1"/><circle cx="153" cy="74" r="1.1"/><circle cx="157" cy="74" r="1.1"/>
+    </g>
+    <rect x="165" y="60.5" width="14" height="19" rx="2.4" fill="#0b1220" stroke="#38bdf8" stroke-opacity="0.8" stroke-width="1.3"/>
+    <g fill="#94a3b8">
+      <circle cx="169" cy="66.5" r="1.1"/><circle cx="172.5" cy="66.5" r="1.1"/><circle cx="176" cy="66.5" r="1.1"/>
+      <circle cx="169" cy="73.5" r="1.1"/><circle cx="172.5" cy="73.5" r="1.1"/><circle cx="176" cy="73.5" r="1.1"/>
+    </g>
+    <rect x="182" y="63.5" width="153" height="13" rx="1.5" fill="#0b1220" stroke="#475569" stroke-width="1.2"/>
+    <g stroke="#64748b" stroke-opacity="0.65" stroke-width="1">
+      <path d="M198 63.5V76.5 M213 63.5V76.5 M227 63.5V76.5 M240 63.5V76.5 M252 63.5V76.5 M263 63.5V76.5 M273 63.5V76.5 M282 63.5V76.5 M290 63.5V76.5 M297 63.5V76.5 M303 63.5V76.5 M309 63.5V76.5 M314 63.5V76.5 M319 63.5V76.5 M324 63.5V76.5 M329 63.5V76.5"/>
+    </g>
+    <g stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="0.8">
+      <path d="M130 65.6H334 M130 68.4H334 M130 71.6H334 M130 74.4H334"/>
+    </g>
+    <path d="M335 62.5 L392 43 L372 70 L392 97 L335 77.5 Z" fill="#101827" stroke="url(#edge)" stroke-width="2.2" stroke-linejoin="round"/>
+    <g fill="#22d3ee">
+      <circle cx="347" cy="57.4" r="2.4"/><circle cx="360" cy="53" r="2.4"/><circle cx="373" cy="48.6" r="2.4"/>
+      <circle cx="347" cy="82.6" r="2.4"/><circle cx="360" cy="87" r="2.4"/><circle cx="373" cy="91.4" r="2.4"/>
+    </g>
+    <path d="M335 62V78" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
   </g>
 
   <!-- HUD corner brackets -->
@@ -108,6 +158,13 @@
     <path d="M1256 46 V24 H1234"/>
     <path d="M24 274 V296 H46"/>
     <path d="M1256 274 V296 H1234"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="642" y="60" text-anchor="middle" font-family="'Cascadia Mono', 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="3.2" fill="#a78bfa">// POWERED BY HEAVY METAL</text>
+  <g fill="#a78bfa" opacity="0.9">
+    <path d="M14 0 L2 22 L11 22 L6 40 L23 16 L13 16 Z" transform="translate(470,42) rotate(12) scale(0.55)"/>
+    <path d="M14 0 L2 22 L11 22 L6 40 L23 16 L13 16 Z" transform="translate(793,42) rotate(12) scale(0.55)"/>
   </g>
 
   <!-- typography -->

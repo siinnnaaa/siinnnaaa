@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Sina — Electronics, Audio, Telecom & AI" width="100%" />
+  <img src="assets/banner-metal.svg" alt="Sina — Electronics, Audio, Telecom, AI & Heavy Metal" width="100%" />
 </div>
 
 <div align="center">
 
-[![Followers](https://img.shields.io/github/followers/siinnnaaa?style=for-the-badge&logo=github&label=Followers&color=0d1117&labelColor=0d1117)](https://github.com/siinnnaaa?tab=followers)
 ![Open to freelance](https://img.shields.io/badge/Open_to-Freelance_%26_Collaboration-0d1117?style=for-the-badge&labelColor=0d1117)
+![Heavy Metal](https://img.shields.io/badge/Heavy_Metal-5b21b6?style=for-the-badge&labelColor=0d1117)
 [![Email](https://img.shields.io/badge/Email-siina.effati@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117)](mailto:siina.effati@gmail.com)
 
 </div>
@@ -20,6 +20,7 @@ My interests sit at the intersection of **electronics, audio, telecom, and AI**.
 
 - 🎓 **Student** — learning every day and turning theory into working projects
 - 💼 **Freelancing** on software, embedded, and signal-processing work
+- 🎸 **Heavy metal & audio** — riffs, guitars, and everything that makes a signal sound good
 - 🚀 **Long-term goal** — building my own startup
 - 🤝 **Open to** freelance projects and collaboration on interesting engineering problems
 
