@@ -4,7 +4,7 @@
 
 ## About
 
-Hands-on electronics and audio enthusiast. I learn by building — from analog and digital circuit design, PCB layout, and embedded firmware to audio signal processing and full-stack software.
+Hands-on electronics and audio lover. I learn by building — from analog and digital circuit design, PCB layout, and embedded firmware to audio signal processing and full-stack software.
 
 - **Audio electronics** — synthesizers, guitar effect pedals, and signal-analysis tools
 - **Embedded systems** — microcontrollers, sensors, and real-time control
