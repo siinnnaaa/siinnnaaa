@@ -1,40 +1,17 @@
 <div align="center">
-  <img src="assets/banner-minimal.svg" alt="Sina — Electronics, Audio, Telecom & AI" width="100%" />
+  <img src="assets/banner-wave.svg" alt="Audio waveform" width="100%" />
 </div>
 
 ## About
 
-I'm **Sina Effati**, an electronics engineer and freelance developer based in Karaj, Iran. I hold a B.Sc. in Electronics Engineering from Shahrood University of Technology and am currently pursuing an M.Sc. in Communication Systems and Networks at Islamic Azad University, Science and Research Branch.
+Hands-on electronics and audio enthusiast. I learn by building — from analog and digital circuit design, PCB layout, and embedded firmware to audio signal processing and full-stack software.
 
-I learn by building — analog and digital circuit design, PCB layout, microcontrollers, and embedded firmware. Audio is the thread that runs through most of my work: synthesizers, guitar pedals, and signal-analysis tools. Alongside hardware, I build full-stack software for real businesses, from offline clinic systems to production-planning PWAs.
+- **Audio electronics** — synthesizers, guitar effect pedals, and signal-analysis tools
+- **Embedded systems** — microcontrollers, sensors, and real-time control
+- **Telecom & signal processing** — circuit design, simulation, and audio DSP
+- **Web software** — practical full-stack tools for real businesses
 
-- **Focus** — audio electronics · embedded systems · telecom & signal processing · web software
-- **Languages** — English (professional) · Italian (beginner, learning)
-- **Open to** — on-site roles in Karaj / Tehran, remote collaboration, and freelance projects
-
-## Experience
-
-**R&D — Solar Micro-Inverter**  
-Shahrood Science & Technology Park · 2024 – 2025  
-Circuit design and simulation for a solar micro-inverter (MPPT) system; translated related technical papers.
-
-**Freelance — Electronics & Web**  
-Self-employed · 2026 – Present  
-Custom electronics, embedded, and web software projects.
-
-**Office & IT Manager**  
-Razi Counseling Center, Karaj · 1 year  
-Administrative operations and IT management for the center.
-
-## Education
-
-**M.Sc. Communication Systems and Networks**  
-Islamic Azad University, Science and Research Branch · in progress
-
-**B.Sc. Electronics Engineering**  
-Shahrood University of Technology
-
-**Best Navigation Award** — Iran Open 2026 autonomous flying robots competition · Sep 2026
+Open to freelance projects, remote collaboration, and interesting engineering problems.
 
 ## Stack
 
@@ -119,7 +96,7 @@ Persian/RTL Word and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, wi
 
 - **Noise Toaster synthesizer** — Semi-modular synth based on Ray Wilson's design: full PCB layout, board assembly, and custom enclosure.
 - **Wah pedal** — Guitar effect built around an STM32 "Black Pill", with a custom PCB and 3D-printed enclosure.
-- **Delay / Reverb pedal** — Instrument effect pedal, in progress (last updated Sep 2026).
+- **Delay / Reverb pedal** — Instrument effect pedal, in progress.
 - **Clinic EMR / CRM** — Offline multi-station clinic system on a LAN: Node.js/Express, Socket.io, SQLite (WAL), UDP server discovery, conflict-free scheduling, doctor-share ledger, formula-driven Excel reports, and zero-downtime backups.
 - **WMS / ERP PWA** — Inventory and production planning for a metal-parts workshop: TypeScript/Express, SQLite, JWT/scrypt RBAC, five-stage part tracking, reorder point & ABC analysis, IRA% stocktaking, KPI dashboard, and RTL UI with Jalali calendar.
 - **3D printer build** — Assembled from parts, wired the electronics, and configured, compiled, and calibrated Marlin firmware.
@@ -133,12 +110,10 @@ Persian/RTL Word and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, wi
 
 ## Contact
 
-Based in Karaj, Iran — available for on-site work in Karaj and Tehran, or remote collaboration.
+Open to freelance work, remote collaboration, and interesting problems in electronics, audio, telecom, or software.
 
 <p align="center">
   <a href="mailto:siina.effati@gmail.com">siina.effati@gmail.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sina-effati-a387902b6">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/siinnnaaa">GitHub</a>
 </p>
