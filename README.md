@@ -4,12 +4,37 @@
 
 ## About
 
-Engineering student and junior developer working across hardware and software — from electronics and embedded control to audio signal processing and AI. I like taking a signal apart, understanding it, and turning it into something useful.
+I'm **Sina Effati**, an electronics engineer and freelance developer based in Karaj, Iran. I hold a B.Sc. in Electronics Engineering from Shahrood University of Technology and am currently pursuing an M.Sc. in Communication Systems and Networks at Islamic Azad University, Science and Research Branch.
 
-- **Student** — learning by building
-- **Freelancing** — software, embedded systems, and signal processing
-- **Goal** — building my own startup
-- **Open to** — freelance projects and collaboration
+I learn by building — analog and digital circuit design, PCB layout, microcontrollers, and embedded firmware. Audio is the thread that runs through most of my work: synthesizers, guitar pedals, and signal-analysis tools. Alongside hardware, I build full-stack software for real businesses, from offline clinic systems to production-planning PWAs.
+
+- **Focus** — audio electronics · embedded systems · telecom & signal processing · web software
+- **Languages** — English (professional) · Italian (beginner, learning)
+- **Open to** — on-site roles in Karaj / Tehran, remote collaboration, and freelance projects
+
+## Experience
+
+**R&D — Solar Micro-Inverter**  
+Shahrood Science & Technology Park · 2024 – 2025  
+Circuit design and simulation for a solar micro-inverter (MPPT) system; translated related technical papers.
+
+**Freelance — Electronics & Web**  
+Self-employed · 2026 – Present  
+Custom electronics, embedded, and web software projects.
+
+**Office & IT Manager**  
+Razi Counseling Center, Karaj · 1 year  
+Administrative operations and IT management for the center.
+
+## Education
+
+**M.Sc. Communication Systems and Networks**  
+Islamic Azad University, Science and Research Branch · in progress
+
+**B.Sc. Electronics Engineering**  
+Shahrood University of Technology
+
+**Best Navigation Award** — Iran Open 2026 autonomous flying robots competition · Sep 2026
 
 ## Stack
 
@@ -18,18 +43,34 @@ Engineering student and junior developer working across hardware and software �
 ![C++](https://img.shields.io/badge/C%2B%2B-21262d?style=flat-square&logo=cplusplus&logoColor=c9d1d9&labelColor=0d1117)
 ![MATLAB](https://img.shields.io/badge/MATLAB-21262d?style=flat-square&labelColor=0d1117)
 ![Simulink](https://img.shields.io/badge/Simulink-21262d?style=flat-square&labelColor=0d1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=c9d1d9&labelColor=0d1117)
 
-**Embedded & Hardware**  
-![TI TMS320F28335](https://img.shields.io/badge/TI_TMS320F28335-21262d?style=flat-square&labelColor=0d1117)
-![Code Composer Studio](https://img.shields.io/badge/Code_Composer_Studio-21262d?style=flat-square&labelColor=0d1117)
+**Hardware & EDA**  
+![Altium Designer](https://img.shields.io/badge/Altium_Designer-21262d?style=flat-square&labelColor=0d1117)
+![OrCAD PSpice](https://img.shields.io/badge/OrCAD_PSpice-21262d?style=flat-square&labelColor=0d1117)
+![Proteus](https://img.shields.io/badge/Proteus-21262d?style=flat-square&labelColor=0d1117)
+![ADS](https://img.shields.io/badge/ADS-21262d?style=flat-square&labelColor=0d1117)
+![FPGA](https://img.shields.io/badge/FPGA_(basic)-21262d?style=flat-square&labelColor=0d1117)
+
+**Embedded & Software**  
 ![Arduino](https://img.shields.io/badge/Arduino-21262d?style=flat-square&logo=arduino&logoColor=c9d1d9&labelColor=0d1117)
+![ESP32](https://img.shields.io/badge/ESP32-21262d?style=flat-square&logo=espressif&logoColor=c9d1d9&labelColor=0d1117)
+![AVR](https://img.shields.io/badge/AVR-21262d?style=flat-square&labelColor=0d1117)
+![STM32](https://img.shields.io/badge/STM32-21262d?style=flat-square&labelColor=0d1117)
+![Node.js](https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=c9d1d9&labelColor=0d1117)
+![Express](https://img.shields.io/badge/Express-21262d?style=flat-square&logo=express&logoColor=c9d1d9&labelColor=0d1117)
+![SQLite](https://img.shields.io/badge/SQLite-21262d?style=flat-square&logo=sqlite&logoColor=c9d1d9&labelColor=0d1117)
 
-**Audio & Desktop**  
+**Audio & Tools**  
 ![Qt](https://img.shields.io/badge/Qt-21262d?style=flat-square&logo=qt&logoColor=c9d1d9&labelColor=0d1117)
 ![FFTW](https://img.shields.io/badge/FFTW-21262d?style=flat-square&labelColor=0d1117)
-![QCustomPlot](https://img.shields.io/badge/QCustomPlot-21262d?style=flat-square&labelColor=0d1117)
+![Studio One](https://img.shields.io/badge/Studio_One-21262d?style=flat-square&labelColor=0d1117)
+![Audacity](https://img.shields.io/badge/Audacity-21262d?style=flat-square&logo=audacity&logoColor=c9d1d9&labelColor=0d1117)
+![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=c9d1d9&labelColor=0d1117)
 
-## Selected Projects
+## Projects
+
+### Selected
 
 <table>
 <tr>
@@ -37,7 +78,7 @@ Engineering student and junior developer working across hardware and software �
 
 ### [WavFFT-Qt](https://github.com/siinnnaaa/WavFFT-Qt)
 
-Desktop WAV analyzer: time-domain waveform and FFT spectrum with zoom, resampling, and playback speed control.
+Desktop audio analyzer in C++/Qt: time-domain waveform and FFT magnitude spectrum via FFTW, with zoom, resampling, segment export, and playback speed control.
 
 <sub>C++ · Qt · FFTW · QCustomPlot</sub>
 
@@ -46,7 +87,7 @@ Desktop WAV analyzer: time-domain waveform and FFT spectrum with zoom, resamplin
 
 ### [MediRemind](https://github.com/siinnnaaa/MediRemind)
 
-Arduino Mega pill manager with a 2.8" touch UI, RTC scheduling, buzzer alarms, EEPROM storage, and a Jalali calendar.
+Arduino Mega medication reminder with a 2.8" TFT touch UI, RTC scheduling, buzzer alarms, EEPROM storage, and a Jalali calendar.
 
 <sub>C++ · Arduino · TFT Touch · RTC DS3231 · EEPROM</sub>
 
@@ -57,7 +98,7 @@ Arduino Mega pill manager with a 2.8" touch UI, RTC scheduling, buzzer alarms, E
 
 ### [TI TMS320F28335 — 3-Phase Inverter](https://github.com/siinnnaaa/TI-TMS320F28335-Simulink-3Phase-Inverter)
 
-Three-phase voltage-source inverter: Simulink model with SPWM, closed-loop C firmware for the C2000 DSP, and a hardware integration guide.
+Three-phase voltage-source inverter with a Simulink model (SPWM), real-time C firmware for the C2000 DSP, and hardware implementation.
 
 <sub>C · MATLAB/Simulink · TMS320F28335 · Code Composer Studio</sub>
 
@@ -74,6 +115,16 @@ Persian/RTL Word and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, wi
 </tr>
 </table>
 
+### More Work
+
+- **Noise Toaster synthesizer** — Semi-modular synth based on Ray Wilson's design: full PCB layout, board assembly, and custom enclosure.
+- **Wah pedal** — Guitar effect built around an STM32 "Black Pill", with a custom PCB and 3D-printed enclosure.
+- **Delay / Reverb pedal** — Instrument effect pedal, in progress (last updated Sep 2026).
+- **Clinic EMR / CRM** — Offline multi-station clinic system on a LAN: Node.js/Express, Socket.io, SQLite (WAL), UDP server discovery, conflict-free scheduling, doctor-share ledger, formula-driven Excel reports, and zero-downtime backups.
+- **WMS / ERP PWA** — Inventory and production planning for a metal-parts workshop: TypeScript/Express, SQLite, JWT/scrypt RBAC, five-stage part tracking, reorder point & ABC analysis, IRA% stocktaking, KPI dashboard, and RTL UI with Jalali calendar.
+- **3D printer build** — Assembled from parts, wired the electronics, and configured, compiled, and calibrated Marlin firmware.
+- **Electronic stethoscope** — Built from scratch with a custom amplifier and low-pass filter.
+
 ## Activity
 
 <div align="center">
@@ -82,12 +133,14 @@ Persian/RTL Word and PDF toolkit for AI agents — Markdown in, DOCX/PDF out, wi
 
 ## Contact
 
-Open to freelance work, collaborations, and interesting problems in electronics, audio, telecom, or AI.
+Based in Karaj, Iran — available for on-site work in Karaj and Tehran, or remote collaboration.
 
 <p align="center">
   <a href="mailto:siina.effati@gmail.com">siina.effati@gmail.com</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/siinnnaaa">github.com/siinnnaaa</a>
+  <a href="https://www.linkedin.com/in/sina-effati-a387902b6">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/siinnnaaa">GitHub</a>
 </p>
 
 <div align="center">
